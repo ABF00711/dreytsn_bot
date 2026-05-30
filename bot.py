@@ -67,7 +67,7 @@ class Bot:
                 label = {1:'A',11:'J',12:'Q',13:'K'}.get(current, str(current))
                 self._status(f'Card: {label}  |  Prev: {before}')
 
-                if before is not None and before + current == 13:
+                if before is not None and before + current == 13 or current == 13:
                     self._click()
                     prev_label = {1:'A',11:'J',12:'Q',13:'K'}.get(before, str(before))
                     self._status(f'CLICK!  {prev_label} + {label} = 13')
